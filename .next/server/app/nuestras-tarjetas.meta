@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/nuestras-tarjetas/layout,_N_T_/nuestras-tarjetas/page,_N_T_/nuestras-tarjetas"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/nuestras-tarjetas/__PAGE__",
+    "/nuestras-tarjetas",
+    "/_index",
+    "/_head"
+  ]
+}

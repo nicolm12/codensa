@@ -1,0 +1,5 @@
+{
+  "/nuestras-tarjetas/page": "app/nuestras-tarjetas/page.js",
+  "/page": "app/page.js",
+  "/soluciones-financieras/page": "app/soluciones-financieras/page.js"
+}
